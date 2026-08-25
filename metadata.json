@@ -1,0 +1,6 @@
+{
+  "name": "ساحة مزاد كرة القدم - Football Auction Arena",
+  "description": "منصة ألعاب كرة قدم تفاعلية تدمج المزاد المباشر وبناء التشكيلات والبطاقات التكتيكية ومحاكاة المباريات الذكية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
